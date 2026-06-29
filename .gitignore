@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Superpowers / brainstorming
+.superpowers/
+
+# Video/generated frames
+.vid_frames/
+.video_frames/
+.frames/
+
+# IDE
+.vscode/
+.idea/
